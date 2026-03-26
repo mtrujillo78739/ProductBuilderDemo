@@ -64,6 +64,7 @@ export function GameBoard() {
           interimTranscript={interimTranscript}
           detectedWords={detectedWords}
           isListening={isListening}
+          isSupported={isSupported}
         />
         <GameControls
           isListening={isListening}

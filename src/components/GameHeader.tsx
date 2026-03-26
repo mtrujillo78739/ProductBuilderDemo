@@ -18,10 +18,10 @@ export function GameHeader({ isListening, filledCount }: GameHeaderProps) {
             isListening ? 'bg-green-500 animate-pulse' : 'bg-gray-400'
           }`}
         />
-        <span className="text-sm text-gray-600">{isListening ? 'Listening...' : 'Paused'}</span>
+        <span className="text-xs sm:text-sm text-gray-600">{isListening ? 'Listening...' : 'Paused'}</span>
       </div>
 
-      <span className="text-sm font-medium text-gray-700">{filledCount - 1} / 24 filled</span>
+      <span className="text-xs sm:text-sm font-medium text-gray-700">{filledCount - 1} / 24 filled</span>
     </header>
   )
 }

@@ -15,7 +15,7 @@ export function BingoCard({ card, winningLine, onSquareClick }: BingoCardProps) 
       {/* BINGO header */}
       <div className="grid grid-cols-5 mb-1">
         {['B', 'I', 'N', 'G', 'O'].map(letter => (
-          <div key={letter} className="text-center font-bold text-blue-600 text-sm sm:text-base py-1">
+          <div key={letter} className="text-center font-bold text-blue-600 text-xs sm:text-sm py-1">
             {letter}
           </div>
         ))}
